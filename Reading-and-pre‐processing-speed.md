@@ -18,11 +18,11 @@ To determine the optimal settings for reading and (pre)processing, we benchmarke
 - TODO: add file details
 
 [[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_bv_multiplexed.png|ALT TEXT]]
-- TODO: add windows and mac system specifications
+Fig X. Read performance on BrainVision (Multiplexed) file format (TODO: add windows and mac system specifications)
 
 ### BrainVision (Vectorized)
 
 - TODO: add file details
 
 [[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_bv_vectorized.png|ALT TEXT]]
-- TODO: add windows and mac system specifications
+Fig X. Read performance on BrainVision (vectorized) file format (TODO: add windows and mac system specifications)
