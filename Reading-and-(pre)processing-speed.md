@@ -36,15 +36,12 @@ Fig X. Read performance on BrainVision (vectorized) file format (TODO: add windo
 Fig X. Read performance on European Data Format file format (TODO: add windows and mac system specifications)
 
 
-## Conclusion
+## Conclusions
 
-Conclusions:
-- BV multiplexed and EDF have to make "jumps" in file to read and reorder the data of an entire channel to be consecutive.
- Therefore, the methods that read per (condition) trial are faster in all conditions.
- 	- Both for non-preloaded and preloaded
- 	- Both in epoch & average epoch
- 	- both for un-cached and cached
-
+- BV multiplexed and EDF have to make "jumps" in file to read and reorder the data of an entire channel to be consecutive. Therefore, the methods that read per (condition) trial are faster in all conditions.
+   - Both for non-preloaded and preloaded
+   - Both in epoch & average epoch
+   - both for un-cached and cached
 
 - For BV vectorized:
    - epoch & averages: by (condition)trial faster in every condition
@@ -53,9 +50,7 @@ Conclusions:
   	- if preloaded: by trial as it doesn't make a  significant difference
 
 - for MEF3
-   - since the format is aimed at long parts of data, there might be something to say in favor of not
-      going by channel
-
+   - since the format is aimed at long parts of data, there might be something to say in favor of not going by channel
    - epoch & averages: by (condition) trial, seems faster for win 11 (only not win 7)
    - epoch: some benefit by channel (only for not-preload, not cached), but argument of longitudinal recordings gives preference for by (condition) trial
 
@@ -65,6 +60,14 @@ This section ...
 
 ## Epoch only
 
+[[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_epoch_win11.png|ALT TEXT]]
+Fix X. Windows 11 <more specs, 64Gb> - Python 3.11 - few samples
 
 ## Epoch and average
 
+[[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_epoch_averages_win11.png|ALT TEXT]]
+Fix X. Windows 11 <more specs, 64Gb> - Python 3.11 - 10 samples
+
+## Conclusions
+
+...
