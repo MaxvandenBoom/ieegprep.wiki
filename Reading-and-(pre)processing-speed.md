@@ -9,9 +9,10 @@ The time that it takes to read data accounts for a significant amount of the tot
 To determine the optimal settings for reading and (pre)processing, we benchmarked the low-level reading routines. Fig xx shows the results in speed for the EDF and Brainvision formats. Because it is unlikely that one specific dataset is analyzed repetitively, we assume that the app will be confronted with a different dataset on every run and we will focus on the uncached (non-virtual memory mapped) results.
 
 
-## FileIO read performance
+# FileIO functions
+This section ...
 
-### BrainVision (Multiplexed)
+## BrainVision (Multiplexed)
 
 - TODO: add file details
 
@@ -19,7 +20,7 @@ To determine the optimal settings for reading and (pre)processing, we benchmarke
 Fig X. Read performance on BrainVision (Multiplexed) file format (TODO: add windows and mac system specifications)
 
 
-### BrainVision (Vectorized)
+## BrainVision (Vectorized)
 
 - TODO: add file details
 
@@ -27,9 +28,43 @@ Fig X. Read performance on BrainVision (Multiplexed) file format (TODO: add wind
 Fig X. Read performance on BrainVision (vectorized) file format (TODO: add windows and mac system specifications)
 
 
-### European Data Format
+## European Data Format
 
 - TODO: add file details
 
 [[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_edf.png|ALT TEXT]]
 Fig X. Read performance on European Data Format file format (TODO: add windows and mac system specifications)
+
+
+## Conclusion
+
+Conclusions:
+- BV multiplexed and EDF have to make "jumps" in file to read and reorder the data of an entire channel to be consecutive.
+ Therefore, the methods that read per (condition) trial are faster in all conditions.
+ 	- Both for non-preloaded and preloaded
+ 	- Both in epoch & average epoch
+ 	- both for un-cached and cached
+
+
+- For BV vectorized:
+   - epoch & averages: by (condition)trial faster in every condition
+   - epoch
+  	- if not preloaded: by channel (not exactly sure why, maybe check on mac)
+  	- if preloaded: by trial as it doesn't make a  significant difference
+
+- for MEF3
+   - since the format is aimed at long parts of data, there might be something to say in favor of not
+      going by channel
+
+   - epoch & averages: by (condition) trial, seems faster for win 11 (only not win 7)
+   - epoch: some benefit by channel (only for not-preload, not cached), but argument of longitudinal recordings gives preference for by (condition) trial
+
+
+# Epoch and average functions
+This section ...
+
+## Epoch only
+
+
+## Epoch and average
+
