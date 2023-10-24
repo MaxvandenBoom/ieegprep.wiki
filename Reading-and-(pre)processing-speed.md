@@ -1,5 +1,3 @@
-# Reading and (pre)processing performance
-
 The time that it takes to read data accounts for a significant amount of the total analysis time. While reading data, there are several factors that influence the performance. Besides straightforward factors such as the speed of the physical drives (i.e. hard drives and solid-state drives) and the transfer speed of the hardware (e.g. type of connection), there are some situation dependent factors.  
   
 - Fragmented vs Continuous: One situational factor is which data needs to be read: multiple fragmented pieces of data that are windowed around trial onsets, a single channel, or the entire dataset; And even when only pieces of data are required, more data might need to be read for preprocessing, for example when an entire channel needs to be high-pass filtered before epoching.
@@ -20,9 +18,18 @@ To determine the optimal settings for reading and (pre)processing, we benchmarke
 [[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_bv_multiplexed.png|ALT TEXT]]
 Fig X. Read performance on BrainVision (Multiplexed) file format (TODO: add windows and mac system specifications)
 
+
 ### BrainVision (Vectorized)
 
 - TODO: add file details
 
 [[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_bv_vectorized.png|ALT TEXT]]
 Fig X. Read performance on BrainVision (vectorized) file format (TODO: add windows and mac system specifications)
+
+
+### European Data Format
+
+- TODO: add file details
+
+[[https://github.com/MaxvandenBoom/ieegprep/wiki/images/perf_fileio_edf.png|ALT TEXT]]
+Fig X. Read performance on European Data Format file format (TODO: add windows and mac system specifications)
